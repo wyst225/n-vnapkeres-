@@ -1,0 +1,7 @@
+C:\Users\Felhasznalo\Documents\Feladatok\névnapkereső\Kalapácsvetés\Kalapácsvetés\bin\Debug\Kalapácsvetés.exe.config
+C:\Users\Felhasznalo\Documents\Feladatok\névnapkereső\Kalapácsvetés\Kalapácsvetés\bin\Debug\Kalapácsvetés.exe
+C:\Users\Felhasznalo\Documents\Feladatok\névnapkereső\Kalapácsvetés\Kalapácsvetés\bin\Debug\Kalapácsvetés.pdb
+C:\Users\Felhasznalo\Documents\Feladatok\névnapkereső\Kalapácsvetés\Kalapácsvetés\obj\Debug\Kalapácsvetés.csproj.AssemblyReference.cache
+C:\Users\Felhasznalo\Documents\Feladatok\névnapkereső\Kalapácsvetés\Kalapácsvetés\obj\Debug\Kalapácsvetés.csproj.CoreCompileInputs.cache
+C:\Users\Felhasznalo\Documents\Feladatok\névnapkereső\Kalapácsvetés\Kalapácsvetés\obj\Debug\Kalapácsvetés.exe
+C:\Users\Felhasznalo\Documents\Feladatok\névnapkereső\Kalapácsvetés\Kalapácsvetés\obj\Debug\Kalapácsvetés.pdb
